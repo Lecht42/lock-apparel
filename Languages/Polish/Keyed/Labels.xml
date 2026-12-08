@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ToggeLockApparelCommandLabel>Zablokuj ubranie</ToggeLockApparelCommandLabel>
+  <ToggleLockApparelCommandDesc>Przełącza możliwość zdejmowania ubrania przez pionka.
+
+Gdy aktywne, pionek nie może zdjąć swojego ubrania, dopóki przełącznik nie zostanie wyłączony.
+  </ToggleLockApparelCommandDesc>
+
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ToggeLockApparelCommandLabel>Заблокувати одяг</ToggeLockApparelCommandLabel>
+  <ToggleLockApparelCommandDesc>Перемикає заборону на знімання одягу персонажем.
+  
+Коли активовано, персонаж не зможе зняти поточний одяг, доки перемикач не буде вимкнено.
+  </ToggleLockApparelCommandDesc>
+
+</LanguageData>

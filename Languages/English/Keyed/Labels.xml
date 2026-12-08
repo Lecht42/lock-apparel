@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ToggeLockApparelCommandLabel>Lock Apparel</ToggeLockApparelCommandLabel>
+  <ToggleLockApparelCommandDesc>Toggles whether the pawn is prevented from unequipping worn apparel.
+
+When active, pawns will be locked into their current clothing and unable to remove it until thetoggle is switched off.
+  </ToggleLockApparelCommandDesc>
+
+</LanguageData>

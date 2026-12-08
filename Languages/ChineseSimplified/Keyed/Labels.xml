@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ToggeLockApparelCommandLabel>锁定服装</ToggeLockApparelCommandLabel>
+  <ToggleLockApparelCommandDesc>切换角色是否被禁止脱下穿着的衣物。
+
+启用时，角色将无法脱下当前穿着，直到关闭该切换开关。
+  </ToggleLockApparelCommandDesc>
+
+</LanguageData>

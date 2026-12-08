@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ToggeLockApparelCommandLabel>Блокировка одежды</ToggeLockApparelCommandLabel>
+  <ToggleLockApparelCommandDesc>Переключает запрет на снятие одежды с персонажа.
+
+При включении персонаж не сможет снять текущую одежду до отключения переключателя.
+  </ToggleLockApparelCommandDesc>
+
+</LanguageData>
